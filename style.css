@@ -1,0 +1,12 @@
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("backround.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+    /* Matn rangini oq qilamiz */
+}
+
+img {
+    max-width: 100%;
+    height: auto;}
